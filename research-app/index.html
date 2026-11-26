@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <title>Research with Mufti Hassan — Learn with Mufti Hassan</title>
 <meta name="description" content="Research with Mufti Hassan — jobs, internships, scholarships, conferences and discipline-wise research guidance for university students worldwide. A Learn with Mufti Hassan platform.">
-<meta name="theme-color" content="#0A2A4D">
+<meta name="theme-color" content="#0B3D2E">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="https://research-with-mufti-hassan.web.app/assets/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="https://research-with-mufti-hassan.web.app/assets/icon-192.png">
@@ -855,6 +855,206 @@ body{background:#E6E2D5}
 .ho-card .ho-paste{min-height:110px;margin-top:8px}
 .ho-card a{word-break:break-word}
 .ho-card select{margin-top:8px}
+</style>
+<style id="v54-redesign">
+/* ============================================================
+   v54 — Google-like redesign (Mufti 2026-11-18)
+   ONE accent only: deep green #0B3D2E. White everywhere, no
+   gradients, no gold, no navy, generous whitespace, flat
+   1px borders instead of shadows, clean sans typography.
+   Presentation only: no IDs, classes, queries, collections
+   or field names changed. This block sits last so it wins
+   the cascade over the v41 design system; tokens are
+   redefined here and components with hardcoded colours
+   are overridden below.
+   ============================================================ */
+:root{
+  --green:#0B3D2E; --green-d:#072A1F; --green-l:#14663C; --green-hover:#0E4A37;
+  --navy:#0B3D2E; --navy-d:#072A1F; --navy-l:#14663C;
+  --navy-hover:#0E4A37; --chrome:#0B3D2E; --navy-text:#0B3D2E;
+  --gold:#0B3D2E; --gold-d:#0B3D2E; --gold-l:#A8D5B5; --gold-hover:#0E4A37;
+  --gold-text:#0B3D2E; --on-gold:#FFFFFF;
+  --bg:#FFFFFF; --paper-warm:#FFFFFF; --card:#FFFFFF;
+  --ink:#202124; --ink-soft:#3C4043; --mut:#5F6368;
+  --line:#E0E0E0; --line-n:#DADCE0; --track:#F1F3F4;
+  --navy-xl:#E8F0EC; --gold-xl:#E8F0EC; --info-bg:#E8F0EC;
+  --ok:#137333; --ok-bg:#E6F4EA; --ok-line:#A8DAB5;
+  --ok-bg-soft:#E6F4EA; --ok-text:#137333;
+  --err:#C5221F; --err-bg:#FCE8E6; --err-line:#F5C6CB;
+  --warn-text:#7A4A00; --warn-bg-soft:#FEF7E0;
+  --tag-green-bg:#E6F4EA; --tag-green:#137333;
+  --tag-purple-bg:#F1F3F4; --tag-purple:#5F6368;
+  --badge-red:#C5221F;
+  --r-sm:8px; --r-md:8px; --r-lg:12px; --r-xl:16px; --r-pill:999px;
+  --radius:8px;
+  --shadow-sm:0 1px 2px rgba(60,64,67,.12);
+  --shadow-md:0 1px 3px rgba(60,64,67,.18);
+  --shadow-lg:0 2px 6px rgba(60,64,67,.20);
+  --font-head:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+body{background:#FFFFFF}
+#app{background:#FFFFFF;box-shadow:none}
+.view{padding:0 20px 40px}
+@media (min-width:1024px){ .view{padding:0 28px 48px} }
+/* ---- headings: near-black sans, links green ---- */
+#app h1,#app h2,#app h3{font-family:var(--font-body);color:var(--ink)}
+a{color:var(--green-l)}
+:focus-visible{outline:2px solid var(--green);outline-offset:2px}
+#app :focus-visible{outline-color:var(--green)}
+/* ---- top bar: flat white ---- */
+#app .topbar{background:#FFFFFF;color:var(--ink);border-bottom:1px solid var(--line);box-shadow:none}
+#app .topbar .ttl{color:var(--ink)}
+#app .topbar .tbtn{background:#F1F3F4;border-color:#DADCE0;color:var(--ink)}
+#app .topbar .tbtn:hover,#app .topbar .tbtn:active{background:#E8EAED}
+#app .topbar :focus-visible{outline-color:var(--green)}
+/* ---- home header: flat white ---- */
+#app .home-head{background:#FFFFFF;color:var(--ink);border-bottom:1px solid var(--line);margin-bottom:12px}
+#app .home-head .ttl .appname{color:var(--ink)}
+#app .home-head .ttl .brand{color:var(--mut)}
+#app .home-head .hbtn,#app .home-head .iconbtn{background:#F1F3F4;border-color:#DADCE0;color:var(--ink)}
+#app .home-head .hbtn:hover,#app .home-head .iconbtn:hover,#app .home-head .hbtn:active{background:#E8EAED}
+#app .avatar-dot{background:var(--green);color:#fff;border-color:#fff}
+#app .home-head :focus-visible{outline-color:var(--green)}
+#app .iconbtn{background:#F1F3F4;border-color:#DADCE0;color:var(--ink)}
+#app .iconbtn:hover{background:#E8EAED}
+/* ---- welcome hero: flat white ---- */
+#app .hero{background:#FFFFFF;color:var(--ink);border-radius:0;border-bottom:1px solid var(--line);padding-top:28px}
+#app .hero-logo{border:1px solid var(--line);border-radius:16px;box-shadow:none}
+#app .hero-title{color:var(--ink)}
+#app .hero-tag{color:var(--ink-soft)}
+#app .hero-ur{color:var(--green)}
+#app .refresh-btn{background:#FFFFFF;border-color:#DADCE0;color:var(--ink)}
+#app .refresh-btn:hover,#app .refresh-btn:active{background:#F1F3F4}
+#app .hero :focus-visible{outline-color:var(--green)}
+/* ---- breaking band: white card, green accent ---- */
+#app .brk-wrap{background:#FFFFFF;color:var(--ink);border:1px solid var(--line);border-left:4px solid var(--green)}
+#app .brk-tag{background:var(--green);color:#fff}
+#app .brk-chip{background:#E8F0EC;border-color:#A8D5B5;color:var(--green)}
+#app .brk-new{background:var(--green);color:#fff}
+#app .brk-arrow{background:#F1F3F4;border-color:#DADCE0;color:var(--ink)}
+#app .brk-arrow:hover{background:#E8EAED}
+#app .brk-dot{background:#DADCE0}
+#app .brk-dot.on{background:var(--green)}
+#app .brk-band:focus-visible{outline-color:var(--green)}
+#app .brk-wrap :focus-visible{outline-color:var(--green)}
+/* ---- consult bar: white card ---- */
+#app .consult-bar{background:#FFFFFF;color:var(--ink);border:1px solid var(--line)}
+#app .consult-bar .tx span{color:var(--mut)}
+#app .consult-bar:hover{background:#F8F9FA}
+/* ---- buttons ---- */
+#app .btn{background:var(--green);border-color:var(--green);color:#fff}
+#app .btn:hover{background:var(--green-hover)}
+#app .btn.goldb{background:var(--green);border-color:var(--green);color:#fff}
+#app .btn.goldb:hover{background:var(--green-hover);border-color:var(--green-hover)}
+#app .btn.ghost{background:#FFFFFF;color:var(--green);border-color:#DADCE0}
+#app .btn.ghost:hover{background:#F8F9FA;border-color:var(--green)}
+#app .btn-google{color:var(--ink)}
+#app .btn-google:hover{border-color:var(--ink)}
+#app .seg button.on{background:var(--green);border-color:var(--green)}
+#app .tab.on{background:var(--green);border-color:var(--green)}
+#app .res-item .open{background:var(--green)}
+/* ---- cards: flat, 1px border, no shadow ---- */
+#app .card,#app .opp-card,#app .notif-item,#app .member-row,#app .doc-item,#app .adm-work-row,#app .lb-row,#app .spec-box,#app .hub-card,#app .tile,#app .info-panel{box-shadow:none}
+#app .tile{border-top:3px solid var(--green)}
+#app .tile:active{background:#F8F9FA}
+#app .tile .cnt{background:var(--green)}
+#app .tile b{color:var(--ink)}
+#app .hub-row:active{background:#F8F9FA}
+#app .hub-row .tx b{color:var(--ink)}
+#app .hub-row .cnt{background:var(--green)}
+#app .hub-row .arr{color:var(--green)}
+#app .stat-chip{border-top:3px solid var(--green)}
+#app .stat-chip b{color:var(--ink)}
+#app .notif-item.unread{border-left:4px solid var(--green)}
+#app .card.accent{border-top:3px solid var(--green)}
+#app .notice{border-color:#A8D5B5;background:#E8F0EC}
+#app .lb-row.you{background:#E8F0EC}
+#app .filebox{background:#FFFFFF}
+#app .ho-card{background:#FFFFFF}
+#app .hub-row:hover,#app .tile:hover,#app .hub-card:hover,#app .spec-box:hover,#app .perf-chip:hover{background:#F8F9FA}
+#app .tile:hover,#app .hub-card:hover,#app .spec-box:hover{border-color:var(--green)}
+#app .hub-card:hover{box-shadow:none}
+#app .tab:hover:not(.on),#app .seg button:hover:not(.on){background:#F1F3F4}
+#app .stepchip:hover:not(.on){border-color:var(--green)}
+#app .open-link:hover{background:#F1F3F4}
+#app .save-btn:hover:not(.saved){border-color:var(--green)}
+#app a.res-item:hover{background:#F8F9FA}
+/* ---- text colours: ink first, green only for accents ---- */
+#app label,#app .tile b,#app .hub-row .tx b,#app .spec-box b,#app .res-item .nm,#app .notif-item .nt,#app .member-row .nm,#app .doc-item .nm,#app .acct-main .nm,#app .kv b,#app .maq-row .ph,#app .perf-chip .pn,#app .lb-rank,#app .lb-score b,#app .score-big,#app .guide-step .gt b,#app .seg button:not(.on),#app .tab:not(.on),#app .save-btn:not(.saved),#app .open-link,#app .stepchip:not(.on),#app .adm-work-row .nm,#app .lb-inf .nm,#app .mysec-h,#app .opp-meta b{color:var(--ink)}
+#app .gold,#app .group-label,#app .perf-head,#app .rec-why,#app .lb-score .lv,#app .hub-row .arr,#app .level-pill,#app .status-pill.pending,#app .tag.scholarship,#app .save-btn.saved{color:var(--green)}
+#app .status-pill.pending{background:#E8F0EC;color:var(--green)}
+#app .rec-why{color:var(--green)}
+#app .tag.job{background:#E8F0EC;color:var(--green)}
+#app .tag.news{background:#F1F3F4;color:var(--mut)}
+#app .tag.own{background:var(--green);color:#fff}
+#app .level-pill{background:#E8F0EC;border-color:#A8D5B5;color:var(--green)}
+#app .ulama-btn{border-left:4px solid var(--green);background:#E8F0EC}
+#app .pbar i{background:var(--green)}
+#app .wbar > div{background:var(--green)}
+/* ---- forms ---- */
+#app input:focus,#app select:focus,#app textarea:focus{outline-color:var(--green);border-color:var(--green)}
+#app .checkrow input,#app .radio-line input,#app .acct-main input{accent-color:var(--green)}
+/* ---- certificate preview & id card: white, green border ---- */
+#app .certprev{background:#FFFFFF;border:1px solid var(--line);box-shadow:none}
+#app .certprev .in{border-color:#A8D5B5}
+#app .certprev .ct{font-family:var(--font-body);color:var(--green)}
+#app .certprev .pl,#app .certprev .pt{color:var(--mut)}
+#app .certprev .nm{font-family:var(--font-body);color:var(--ink)}
+#app .certprev .rule{background:var(--green)}
+#app .certprev .bd{color:var(--ink-soft)}
+#app .certprev .ft{color:var(--mut)}
+#app .certprev .sg b{font-family:var(--font-body);color:var(--green)}
+#app .idcard{background:#FFFFFF;color:var(--ink);border:1px solid var(--line);box-shadow:none}
+#app .idc-head{border-bottom-color:#DADCE0}
+#app .idc-head .t b{color:var(--green)}
+#app .idc-head .t span{color:var(--mut)}
+#app .idc-pill{background:var(--green);color:#fff}
+#app .idc-photo{border-color:#A8D5B5;background:#F1F3F4}
+#app .hero-logo{box-shadow:none}
+#app .idcard{box-shadow:none}
+#app #toast{box-shadow:0 1px 3px rgba(60,64,67,.25) !important;border:1px solid rgba(11,61,46,.35) !important;background:var(--green) !important}
+#app .topbar :focus-visible,#app .home-head :focus-visible,#app .hero :focus-visible,#app .brk-wrap :focus-visible,#app .consult-bar :focus-visible,#app .idcard :focus-visible{outline-color:var(--green)}
+/* ---- saved-data banner: unmissable, dated, green (v54) ---- */
+#saved-data-notice{background:#E6F4EA;color:#0B3D2E;border-bottom:2px solid #0B3D2E;font-weight:600}
+#saved-data-notice .urn{color:#0B3D2E}
+/* ---- admin preview banner: white, green ---- */
+#preview-banner{background:#FFFFFF;color:var(--ink);border-bottom:1px solid var(--line);box-shadow:none}
+#preview-banner button{background:var(--green);color:#fff}
+body.preview-on{padding-top:45px}
+/* ---- dark mode: same one-accent system, green on dark grey ---- */
+@media (prefers-color-scheme:dark){
+  :root{
+    --bg:#202124; --paper-warm:#202124; --card:#2D2E30;
+    --ink:#E8EAED; --ink-soft:#DADCE0; --mut:#9AA0A6;
+    --line:#3C4043; --line-n:#5F6368; --track:#3C4043;
+    --navy:#A8D5B5; --navy-d:#A8D5B5; --navy-l:#A8D5B5;
+    --navy-hover:#C8E6C9; --chrome:#A8D5B5; --navy-text:#A8D5B5;
+    --green:#A8D5B5; --green-d:#C8E6C9; --green-l:#A8D5B5; --green-hover:#C8E6C9;
+    --gold:#A8D5B5; --gold-d:#A8D5B5; --gold-l:#A8D5B5; --gold-hover:#C8E6C9;
+    --gold-text:#A8D5B5; --on-gold:#202124;
+    --navy-xl:#2D3B32; --gold-xl:#2D3B32; --info-bg:#2D3B32;
+    --ok:#A8D5B5; --ok-bg:#1E3A2A; --ok-line:#2E5A3E;
+    --ok-bg-soft:#1E3A2A; --ok-text:#A8D5B5;
+    --err:#FF9D8A; --err-bg:#3A1D18; --err-line:#7A3A2E;
+    --warn-text:#FDD663; --warn-bg-soft:#3A2F10;
+    --tag-green-bg:#1E3A2A; --tag-green:#A8D5B5;
+    --tag-purple-bg:#3C4043; --tag-purple:#9AA0A6;
+  }
+  body{background:#202124}
+  #app{background:#202124;box-shadow:none}
+  #app .topbar,#app .home-head,#app .hero{background:#202124;color:var(--ink)}
+  #app .topbar .tbtn,#app .home-head .hbtn,#app .home-head .iconbtn,#app .iconbtn,#app .refresh-btn{background:#3C4043;border-color:#5F6368;color:var(--ink)}
+  #app .brk-wrap,#app .consult-bar{background:#2D2E30;color:var(--ink)}
+  #app .btn,#app .btn.goldb{background:#A8D5B5;border-color:#A8D5B5;color:#202124}
+  #app .btn.ghost{background:#2D2E30;color:#A8D5B5;border-color:#5F6368}
+  #app .seg button.on,#app .tab.on{background:#A8D5B5;border-color:#A8D5B5;color:#202124}
+  #app .avatar-dot{background:#A8D5B5;color:#202124}
+  #saved-data-notice{background:#1E3A2A;color:#A8D5B5;border-bottom-color:#A8D5B5}
+  #saved-data-notice .urn{color:#A8D5B5}
+  #preview-banner{background:#2D2E30;color:var(--ink)}
+  #app #toast{background:#3C4043 !important}
+}
 </style>
 </head>
 <body>
@@ -3255,6 +3455,24 @@ function showView(id){
   if(id === "view-recommended") renderRecommended();
   if(id === "view-iium") renderIIUM();
 }
+/* Deep links (Mufti 2026-11-26): promotion posts link straight to a
+   section — #opportunities (the hub), #scholarships, #conferences,
+   #jobs. The hash survives the login/gates flow on the same page, and
+   landHome() honours it at every post-login landing instead of always
+   going to the home view. Gates and admin routing are unchanged. */
+function deepLinkView(){
+  const h = (location.hash || "").replace(/^#\/?/, "").toLowerCase();
+  if(h === "opportunities" || h === "opps") return { view:"view-hub-opps" };
+  if(h === "scholarships" || h === "scholarship") return { view:"view-opps", cat:"scholarship" };
+  if(h === "conferences" || h === "conference") return { view:"view-opps", cat:"conference" };
+  if(h === "jobs" || h === "job") return { view:"view-opps", cat:"job" };
+  return null;
+}
+function landHome(){
+  const d = deepLinkView();
+  if(d){ if(d.cat) renderOpps(d.cat); showView(d.view); return; }
+  showView("view-home");
+}
 function toast(text, ms){
   const t = document.getElementById("toast"); t.textContent = text; t.style.display = "block";
   clearTimeout(t._h); t._h = setTimeout(()=>{ t.style.display = "none"; }, ms || 3200);
@@ -3405,7 +3623,7 @@ function goAfterLogin(){
   if(ME.role === "admin" && !isPreview()) return showView("view-admin");
   if(isPreview()) return showView("view-home");   /* preview always lands on the student home */
   if(!accessComplete(ME)) return renderGates(), showView("view-gates");
-  showView("view-home");
+  landHome();
 }
 /* ================= Validation helpers ================= */
 function showErr(id, bad){ const e = document.getElementById(id); if(e) e.classList.toggle("show", !!bad); return !bad; }
@@ -7177,7 +7395,7 @@ function wire(){
                     cvLink: cvlink, cvLinkOther: !!cvInfo.other, linkedin:normLinkedIn(linkedin), scholar:normScholar(scholar) };
     ensureMemberId(ME);
     persist(); if(FB) FB.saveUser(ME);
-    toast("Welcome in, " + ME.name.split(" ")[0] + "!"); showView("view-home");
+    toast("Welcome in, " + ME.name.split(" ")[0] + "!"); landHome();
   });
   $("gate-linkedin").addEventListener("blur", ()=>{ const bad = !validLinkedIn($("gate-linkedin").value.trim()); showErr("err-gate-linkedin", bad); showErr("err-gate-linkedin-ur", bad); });
   $("gate-scholar").addEventListener("blur", ()=>{ const bad = !validScholar($("gate-scholar").value.trim()); showErr("err-gate-scholar", bad); showErr("err-gate-scholar-ur", bad); });
@@ -7661,31 +7879,41 @@ if(typeof FIREBASE_CONFIG !== "undefined" && FIREBASE_CONFIG){
        docs beyond the newest 20 are therefore never read at all;
        expired docs inside a loaded page are read but hidden by
        notExpired() in visibleNews() — same as before, for those.
-       Cache: a fresh (<=15 min) localStorage copy of page 1 skips the
-       listener attach entirely; manual Refresh clears it (appRefresh)
-       so the next attach re-reads. Load more fetches the next page
-       with startAfter (snapshot when available, else the createdAt
-       value) and appends deduped docs. Saved posts older than the
-       loaded pages are fetched individually by id (small lookups) so
-       the Saved tab stays complete. */
+       Cache (v54, live-first): a fresh (<=15 min) localStorage copy
+       of page 1 renders INSTANTLY as a placeholder — but the live
+       listener is ALWAYS attached and replaces it the moment live
+       data arrives. The cache is never the final answer, so the list
+       can never sit silently stale on a device. Manual Refresh
+       clears the cache (appRefresh) so the next attach re-reads.
+       Load more fetches the next page with startAfter (snapshot
+       when available, else the createdAt value) and appends deduped
+       docs. Saved posts older than the loaded pages are fetched
+       individually by id (small lookups) so the Saved tab stays
+       complete. */
     let newsCursorSnap = null, newsCursorVal = "", newsLoadingMore = false;
+    let newsLiveLoaded = false; /* v54: true once live news has landed this session */
     let savedAttempted = new Set();
     function subNews(){
       savedAttempted = new Set(); newsCursorSnap = null; newsCursorVal = "";
-      newsShown = NEWS_PAGE_SIZE; newsFromCache = false;
+      newsShown = NEWS_PAGE_SIZE; newsFromCache = false; newsLiveLoaded = false;
       const cached = readNewsCache();
       if(cached){
+        /* v54 live-first: render the fresh cache at once so the list
+           appears instantly — then ALWAYS attach the live listener
+           below. Live data replaces the cache on arrival; the old
+           code returned here and never fetched live at all. */
         newsFromCache = true;
         newsCursorVal = cached.docs.length ? (cached.docs[cached.docs.length-1].createdAt || "") : "";
         newsExhausted = cached.docs.length < NEWS_PAGE_SIZE;
         applyColl("news", withSources(cached.docs));
         fetchMissingSaved();
-        return;
+        /* fall through: attach the live listener */
       }
       unsubs.push(onSnapshot(query(collection(db,"news"), orderBy("createdAt","desc"), limit(NEWS_PAGE_SIZE)), s => {
         const docs = s.docs.map(d => Object.assign(d.data(), {id:d.id}));
         if(s.docs.length){ newsCursorSnap = s.docs[s.docs.length-1]; newsCursorVal = newsCursorSnap.data().createdAt || ""; }
         newsExhausted = docs.length < NEWS_PAGE_SIZE;
+        newsFromCache = false; newsLiveLoaded = true;
         applyColl("news", withSources(docs));
         writeNewsCache(docs);
         writeLastGood(docs);
@@ -7702,7 +7930,11 @@ if(typeof FIREBASE_CONFIG !== "undefined" && FIREBASE_CONFIG){
       for(const id of missing){
         try{ const s = await getDoc(doc(db,"news",id)); if(s.exists()){ const d = Object.assign(s.data(), {id:s.id}); if(!DB.news.find(x => x.id === d.id)) DB.news.push(d); } }catch(e){}
       }
-      writeLastGood(DB.news);
+      /* v54: only stamp last-good from live-loaded docs. Stamping the
+         cached page-1 here used to refresh the saved date on stale
+         docs, so the dated banner could later claim data was fresh
+         when it was not. */
+      if(newsLiveLoaded) writeLastGood(DB.news);
       rerender();
     }
     async function loadMoreNews(){
@@ -7728,31 +7960,38 @@ if(typeof FIREBASE_CONFIG !== "undefined" && FIREBASE_CONFIG){
       }catch(e){ console.warn("load more news", e && e.code); }
       newsLoadingMore = false;
     }
-    /* ---------- Public preview (v52, Mufti 2026-11-17) ----------
+    /* ---------- Public preview (v52, Mufti 2026-11-17; v54 live-first) ----------
        Signed-out visitors see the 5 newest non-expired opportunities on
        the welcome screen. The /news read rule is public, so this one-time
        read works without auth — no user data, no other collection. A
-       fresh 15-minute cache is reused; on failure the last-good copy
-       fills the preview (with the dated notice) and a total miss hides
-       the preview section instead of erroring. */
+       fresh 15-minute cache renders instantly as a placeholder, but the
+       live read ALWAYS follows and replaces it; on failure with a fresh
+       cache already shown, the cache stays (it is at most 15 min old)
+       and the older last-good copy is NOT substituted. Only a total
+       miss (no cache, live failed) falls back to last-good with the
+       dated notice — or hides the preview section instead of erroring. */
     let publicNewsDone = false;
     async function subPublicNews(){
       if(publicNewsDone) return; publicNewsDone = true;
+      const cached = readNewsCache();
+      if(cached){
+        /* v54 live-first: render the fresh cache at once so the preview
+           appears instantly — then ALWAYS fetch live below. The old
+           code returned here and never fetched live at all. */
+        newsFromCache = true;
+        newsCursorVal = cached.docs.length ? (cached.docs[cached.docs.length-1].createdAt || "") : "";
+        newsExhausted = cached.docs.length < NEWS_PAGE_SIZE;
+        publicNewsReady = true; /* before applyColl: its rerender shows items, not the loading line */
+        applyColl("news", withSources(cached.docs));
+        if(window.renderWelcomePreview) renderWelcomePreview();
+        /* fall through to the live fetch */
+      }
       try{
-        const cached = readNewsCache();
-        if(cached){
-          newsFromCache = true;
-          newsCursorVal = cached.docs.length ? (cached.docs[cached.docs.length-1].createdAt || "") : "";
-          newsExhausted = cached.docs.length < NEWS_PAGE_SIZE;
-          publicNewsReady = true; /* before applyColl: its rerender shows items, not the loading line */
-          applyColl("news", withSources(cached.docs));
-          if(window.renderWelcomePreview) renderWelcomePreview();
-          return;
-        }
         const s = await getDocs(query(collection(db,"news"), orderBy("createdAt","desc"), limit(NEWS_PAGE_SIZE)));
         const docs = s.docs.map(d => Object.assign(d.data(), {id:d.id}));
         if(s.docs.length){ newsCursorSnap = s.docs[s.docs.length-1]; newsCursorVal = newsCursorSnap.data().createdAt || ""; }
         newsExhausted = docs.length < NEWS_PAGE_SIZE;
+        newsFromCache = false; newsLiveLoaded = true;
         publicNewsReady = true; /* before applyColl: its rerender shows items, not the loading line */
         applyColl("news", withSources(docs));
         writeNewsCache(docs);
@@ -7760,6 +7999,13 @@ if(typeof FIREBASE_CONFIG !== "undefined" && FIREBASE_CONFIG){
         if(window.renderWelcomePreview) renderWelcomePreview();
       }catch(e){
         console.warn("public news", e && e.code);
+        if(cached){
+          /* v54: the fresh (<=15 min) cache is already on screen —
+             keep it. Substituting the older last-good copy here would
+             make the preview OLDER, not fresher. */
+          publicNewsReady = true;
+          return;
+        }
         const fellBack = applyNewsFallback();
         publicNewsReady = true; /* first load over — fallback items render, or the section hides */
         if(fellBack && window.renderWelcomePreview) renderWelcomePreview();

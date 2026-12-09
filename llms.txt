@@ -18,6 +18,7 @@
 - [About](https://learnwithmuftihassan.com/about/): Scholarly profile, education and credentials.
 - [Research](https://learnwithmuftihassan.com/research/): Madrasah education and project-based learning research.
 - [Publications](https://learnwithmuftihassan.com/publications/): Selected journal articles by Sadheer Khan.
+- [Free Books](https://learnwithmuftihassan.com/books/): Free PDF books — «ادارہ سازی کا فن» (Urdu, 326 pp), The Art of Institution Building (English, 267 pp), The Art of Research in the AI Age (English, 252 pp) and «مصنوعی ذہانت کے دور میں تحقیق کا فن» (Urdu, 280 pp). Free download, no registration.
 - [AI for Scholars](https://learnwithmuftihassan.com/ai-for-scholars/): NotebookLM, ChatGPT, Gemini and digital research skills for ulama and researchers.
 - [Research Methodology](https://learnwithmuftihassan.com/research-methodology/): فنِ تحقیق training, proposal to publication.
 - [Courses](https://learnwithmuftihassan.com/courses/): Free courses for ulama and madrasa students.

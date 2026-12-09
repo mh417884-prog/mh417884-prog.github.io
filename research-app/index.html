@@ -27,11 +27,7 @@
 <link rel="apple-touch-icon" href="https://research-with-mufti-hassan.web.app/assets/icon-192.png">
 <script src="assets/vendor/qrcode.min.js"></script>
 <style>
-@font-face{
-  font-family:'Jameel Noori Nastaleeq';
-  src:url('assets/JameelNooriNastaleeq.woff2') format('woff2');
-  font-display:swap;
-}
+
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
   --navy:#0A2A4D; --navy-d:#061F3A; --navy-l:#17497C; --navy-xl:#EAF0F7;
@@ -44,11 +40,11 @@
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 html,body{min-height:100%}
 body{
-  font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  font-family:"Jameel Noori Kasheeda","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
   background:#E9E6DA; color:var(--ink); font-size:16.5px; line-height:1.55;
   overflow-x:hidden;
 }
-.ur{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl;text-align:right;line-height:2.0;overflow-wrap:break-word}
+.ur{font-family:"Jameel Noori Kasheeda",'Jameel Noori Nastaleeq',serif;direction:rtl;text-align:right;line-height:2.0;overflow-wrap:break-word}
 img{max-width:100%}
 a{color:var(--navy-l)}
 button{font-family:inherit}
@@ -173,15 +169,15 @@ p{margin-bottom:10px}
 .certprev{background:linear-gradient(140deg,#17497C,#0A2A4D 60%,#061F3A);border:2px solid var(--gold);border-radius:12px;padding:7px;margin:12px 0}
 .certprev .in{border:1px solid rgba(201,162,39,.55);border-radius:8px;padding:22px 16px;text-align:center}
 .certprev img{width:58px;height:58px;border-radius:11px;background:#fff;padding:3px}
-.certprev .ct{font-family:Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:#F7E08B;margin:9px 0 2px;line-height:1.25}
+.certprev .ct{font-family:"Jameel Noori Kasheeda",Georgia,'Times New Roman',serif;font-size:24px;font-weight:700;color:#F7E08B;margin:9px 0 2px;line-height:1.25}
 .certprev .pl{font-size:12.5px;color:#D8E2EE;letter-spacing:.03em}
 .certprev .pt{font-size:13px;color:#D8E2EE;margin-top:14px}
-.certprev .nm{font-family:Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:#fff;margin:3px 0 2px;line-height:1.3}
+.certprev .nm{font-family:"Jameel Noori Kasheeda",Georgia,'Times New Roman',serif;font-size:22px;font-weight:700;color:#fff;margin:3px 0 2px;line-height:1.3}
 .certprev .rule{width:180px;height:2px;background:var(--gold);margin:10px auto}
 .certprev .bd{font-size:13.5px;color:#EAF1F8;line-height:1.6}
 .certprev .ft{display:flex;justify-content:space-between;gap:10px;margin-top:18px;font-size:11.5px;color:#B9C9DA;text-align:left}
 .certprev .sg{text-align:right}
-.certprev .sg b{display:block;font-family:Georgia,'Times New Roman',serif;font-size:14.5px;color:#F7E08B}
+.certprev .sg b{display:block;font-family:"Jameel Noori Kasheeda",Georgia,'Times New Roman',serif;font-size:14.5px;color:#F7E08B}
 .tag{display:inline-block;font-size:12.5px;font-weight:700;letter-spacing:.02em;line-height:1.5;
   padding:2px 10px;border-radius:11px;background:var(--navy-xl);color:var(--navy);margin:0 6px 4px 0;vertical-align:middle}
 .tag.job{background:#E3ECF7;color:#0A2A4D}
@@ -420,7 +416,7 @@ a.res-item:hover{background:#FBF8EC}
 .doc-item .inf{flex:1;min-width:0}
 .doc-item .nm{font-weight:700;color:var(--navy);font-size:15.5px}
 .doc-item .ds{font-size:13px;color:var(--mut)}
-textarea.ur-in{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl;text-align:right;line-height:2.0;font-size:17px}
+textarea.ur-in{font-family:"Jameel Noori Kasheeda",'Jameel Noori Nastaleeq',serif;direction:rtl;text-align:right;line-height:2.0;font-size:17px}
 .opp-actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:8px;align-items:center}
 .save-btn{background:#fff;border:1px solid var(--line-n);color:var(--navy);border-radius:9px;padding:8px 13px;min-height:44px;font-size:14px;font-weight:600;cursor:pointer;font-family:inherit}
 .save-btn.saved{background:var(--gold-xl);border-color:var(--gold);color:#7A5E08}
@@ -437,7 +433,7 @@ textarea.ur-in{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl;text-ali
 .open-link:active{background:#D7E3F0}
 
 /* ---------- Top Performers (home strip + leaderboard) ---------- */
-.urn{font-family:'Jameel Noori Nastaleeq',serif}
+.urn{font-family:"Jameel Noori Kasheeda",'Jameel Noori Nastaleeq',serif}
 .perf-head{
   display:flex;align-items:center;justify-content:space-between;gap:8px;width:100%;
   background:none;border:none;cursor:pointer;padding:0;margin:16px 0 0;
@@ -690,8 +686,8 @@ textarea.ur-in{font-family:'Jameel Noori Nastaleeq',serif;direction:rtl;text-ali
   --shadow-md:0 4px 12px rgba(6,31,58,.10);
   --shadow-lg:0 8px 20px rgba(6,31,58,.12);
   --dur:200ms; --ease:ease;
-  --font-head:Georgia,'Jameel Noori Nastaleeq','Times New Roman',serif;
-  --font-body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Jameel Noori Kasheeda",Georgia,'Jameel Noori Nastaleeq','Times New Roman',serif;
+  --font-body:"Jameel Noori Kasheeda","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
   --font-nastaliq:'Jameel Noori Nastaleeq',serif;
   --sp-1:4px; --sp-2:8px; --sp-3:12px; --sp-4:16px;
   --sp-5:20px; --sp-6:24px; --sp-8:32px;
@@ -906,8 +902,8 @@ body{background:#E6E2D5}
   --shadow-sm:0 1px 2px rgba(60,64,67,.12);
   --shadow-md:0 1px 3px rgba(60,64,67,.18);
   --shadow-lg:0 2px 6px rgba(60,64,67,.20);
-  --font-head:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
-  --font-body:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-head:"Jameel Noori Kasheeda","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
+  --font-body:"Jameel Noori Kasheeda","Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;
 }
 body{background:#FFFFFF}
 #app{background:#FFFFFF;box-shadow:none}
@@ -1072,6 +1068,7 @@ body.preview-on{padding-top:45px}
   #app #toast{background:#3C4043 !important}
 }
 </style>
+<link rel="stylesheet" href="/assets/kasheeda.css?v=20261209">
 </head>
 <body>
 <div id="app">
